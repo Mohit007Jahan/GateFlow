@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C++ and C compiled files
+*.so
+*.dylib
+*.dll
+*.pyd
+*.exe
+*.obj
+*.o
+*.a
+*.lib
+
+# Build & Dist directories
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# OS specific files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & Temporary Scratch Files
+*.log
+scratch/
+.system_generated/
+*.png
+!screenshots/*.png
